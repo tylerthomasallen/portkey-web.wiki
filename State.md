@@ -4,13 +4,13 @@
     lat: 38.123123, 
     lng: -122.12312, 
     streetAdress: '2713 Folsom St. SF CA' 
- },
+  },
  
   destination: { 
     lat: 38.453454, 
     lng: -122.45345, 
     streetAddress: '2268 Jackson St. SF CA' 
- },
+  },
 
   lyft: {
   },
