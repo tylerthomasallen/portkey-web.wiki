@@ -4,7 +4,7 @@ Portkey is a web application that utilizes the Google API, Lyft API and Uber API
 
 ## 1. Create project skeleton and host on Heroku (1 day)
 
-## 2. New account creation, and login (10/10/18) (2 days)
+## 2. New account creation, and login (2 days)
 
 * Users can sign up, sign in, log out
 * Users can't use certain features without logging in (ordering a ride)
